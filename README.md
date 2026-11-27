@@ -3,7 +3,7 @@
 A Streamlit app showing when people rent bikes in Washington, D.C. (2011–2012),
 using the hourly data (`hour.csv`).
 
-**Live app:** [https://<your-app>.streamlit.app](https://bike-sharing-a.streamlit.app/)
+**Live app:** [https://bike-sharing-a.streamlit.app/](https://bike-sharing-a.streamlit.app/)
 
 ## What the app shows
 Seven questions: the typical hour, change over time, daily pattern, casual vs
